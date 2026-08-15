@@ -1,0 +1,5 @@
+Parameter,Value
+Algorithm,K-Means
+Dataset,Iris
+Number of Clusters,3
+Random State,42
